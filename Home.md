@@ -1,9 +1,9 @@
 # WoodyToys
 
 ## besoin:
-- site web statique    www.wtX.ephec-ti.be
-- site e-commerce (db) b2b.wtX.ephec-ti.be
-- intranet             intranet.wtX.ephec-ti.be
+- site web statique    www.wt9.ephec-ti.be
+- site e-commerce (db) b2b.wt9.ephec-ti.be
+- intranet             intranet.wt9.ephec-ti.be
 
 ## images à créer:
 - DNS (bind)
