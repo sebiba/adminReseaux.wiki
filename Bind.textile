@@ -1,11 +1,11 @@
 <h2>Fichier de configuration et installation</h2>
 <ul>
 <li><a href="https://github.com/sebiba/adminReseaux/tree/master/bind">Configuration DNS</a></li>
-<li>Étapes d'installation</li><br>
-Télécharger la dernière version de l'image : <pre><code>sudo docker pull goostry/bind:latest</code></pre>
-Supprimer le container déjà en cours : <pre><code>sudo docker rm -f bind</code></pre>
-Démarrer à nouveau le container : <pre><code>sudo docker run -d -p 53:53 -p 53:53/udp --name bind goostry/bind:latest</code></pre>
+<li>Étapes d'installation</li>
 </ul>
+→ Télécharger la dernière version de l'image : <pre><code>sudo docker pull goostry/bind:latest</code></pre>
+→ Supprimer le container déjà en cours : <pre><code>sudo docker rm -f bind</code></pre>
+→ Démarrer à nouveau le container : <pre><code>sudo docker run -d -p 53:53 -p 53:53/udp --name bind goostry/bind:latest</code></pre>
 
 <h2>Difficultés rencontrées et étapes de réalisation</h2>
 <ol>
