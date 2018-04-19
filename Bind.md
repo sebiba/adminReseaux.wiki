@@ -6,5 +6,10 @@
 <p>              Supprimer le container déjà en cours : `sudo docker rm -f bind`</p>
 <p>              Démarrer à nouveau le container : `sudo docker run -d -p 53:53 -p 53:53/udp --name bind goostry/bind`
 </ul>
+```ruby
+  def foo
+    puts 'bar'
+  end
+```
 
 
