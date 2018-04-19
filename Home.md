@@ -20,7 +20,7 @@
 <li><a href="https://github.com/sebiba/adminReseaux/wiki/serveur-web">Partie serveur web</a></li></ul>
 
 <h2>Mission 2:</h2>
-<ul><li><a href="">Partie Mail</a></li></ul>
+<ul><li><a href="https://github.com/sebiba/adminReseaux/wiki/Mail">Partie Mail</a></li></ul>
 
 <h2>Mission 3:</h2>
 <ul><li><a href="">Partie VOIP</a></li></ul>
