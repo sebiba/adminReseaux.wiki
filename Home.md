@@ -6,5 +6,5 @@
 - intranet             intranet.wt9.ephec-ti.be
 
 ## images à créer:
-- DNS (bind)
+- <a href="https://github.com/sebiba/adminReseaux/wiki/bind">DNS (bind)</a>
 - <a href="https://github.com/sebiba/adminReseaux/wiki/serveur-web">3 serveur web</a>
