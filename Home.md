@@ -1,10 +1,26 @@
-# WoodyToys
+<h1>WoodyToys</h1>
 
-## besoin:
-- site web statique    www.wt9.ephec-ti.be
-- site e-commerce (db) b2b.wt9.ephec-ti.be
-- intranet             intranet.wt9.ephec-ti.be
+<h2>Besoins du client:</h2>
+<ul>
+<li>Un site web statique    www.wt9.ephec-ti.be</li>
+<li>Un site e-commerce (db) b2b.wt9.ephec-ti.be</li>
+<li>Un intranet             intranet.wt9.ephec-ti.be</li>
+<li>Un sevice mail avec des adresses employés et des adresses théorique (contact, b2b, ...)</li>
+<ul>
 
-## images à créer:
-- <a href="https://github.com/sebiba/adminReseaux/wiki/bind">DNS (bind)</a>
-- <a href="https://github.com/sebiba/adminReseaux/wiki/serveur-web">3 serveur web</a>
+<h2>Schémas</h2>
+<h3><u>Schéma logique:</u></h3>
+<img src="https://github.com/sebiba/adminReseaux/blob/master/Sch%C3%A9ma%20logique.png">
+<h3><u>Schéma physique:</u></h3>
+<img src="https://github.com/sebiba/adminReseaux/blob/master/Sch%C3%A9ma%20physique.png">
+
+
+<h2>Mission 1:</h2>
+<ul><li> <a href="https://github.com/sebiba/adminReseaux/wiki/bind">Partie DNS (bind)</a></li>
+<li><a href="https://github.com/sebiba/adminReseaux/wiki/serveur-web">Partie serveur web</a></li></ul>
+
+<h2>Mission 2:</h2>
+<ul><li><a href="">Partie Mail</a></li></ul>
+
+<h2>Mission 3:</h2>
+<ul><li><a href="">Partie VOIP</a></li></ul>
