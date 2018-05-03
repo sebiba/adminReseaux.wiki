@@ -8,6 +8,6 @@
 → Lancer le container : <pre><code>sudo docker-compose up -d</code></pre>
 → Vos sites web tourne vérifier aux adresses<br>
 <ol>
-<li><a href="wt9.ephec-ti.be">wt9.ephec-ti.be</a></li>
-<li><a href="b2b.wt9.ephec-ti.be">b2b.wt9.ephec-ti.be</a></li>
-<li><a href="intranet.wt9.ephec-ti.be">intranet.wt9.ephec-ti.be</a> (Attention il est interne)</li> 
+<li><a href="http://wt9.ephec-ti.be">wt9.ephec-ti.be</a></li>
+<li><a href="http://b2b.wt9.ephec-ti.be">b2b.wt9.ephec-ti.be</a></li>
+<li><a href="http://intranet.wt9.ephec-ti.be">intranet.wt9.ephec-ti.be</a> (Attention il est interne)</li> 
