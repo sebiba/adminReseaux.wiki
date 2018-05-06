@@ -1,0 +1,1 @@
+* Pour l'instant j'ai utilisé la configuration d'Adrien pour faire quelques tests. J'ai donc un directeur, une secrétaire et des employés. Chacun peut contacter plusieurs personnes selon des règles bien précises
