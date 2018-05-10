@@ -1,1 +1,14 @@
-* Pour l'instant j'ai utilisé la configuration d'Adrien pour faire quelques tests. J'ai donc un directeur, une secrétaire et des employés. Chacun peut contacter plusieurs personnes selon des règles bien précises
+Pour lancer la VoIp, télécharger les fichiers ci dessous
+
+- à venir
+
+Il faut absolument changer l'adresse IP dans le fichier sip.conf avec votre adresse IP du serveur.
+
+Ensuite si besoin vous pouvez faire des modifications dans les fichiers 
+users.conf : changer les utilisateurs de la VoIp
+Voicemail.conf : changer la boite vocale des utilisateurs
+extension.conf : changer le dial-plan
+
+Pour ajouter des options ou focntionnalités, n'hésitez pas à aller voir sur ce site-là : 
+
+- à venir
