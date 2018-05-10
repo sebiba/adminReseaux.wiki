@@ -14,3 +14,11 @@
     <li>afficher les logs du serveur</li>
 <pre>./setup.sh debug show-mail-logs</pre>
 </ul>
+<h2>composition</h2>
+<u>postfix-accounts.cf</u><span>list des adresses mails avec une clé de cryptage sha512 associée</span>
+<u>chksum</u><span>clé de cryptage sha512</span>
+<u>TrustedHosts</u><span>lists des adresses de confiance</span>
+<u>SigningTable</u><span>nom de domaine</span>
+<u>KeyTable</u><span>lien vers la clé privée rsa dans le fichier mail.private</span>
+<u>mail.private</u><span>clé privée rsa pour securiser</span>
+<u>mail.txt</u><span>clé DKIM devant etre inscrite dans le dns</span>
