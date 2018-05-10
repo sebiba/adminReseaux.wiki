@@ -17,3 +17,7 @@ Ensuite lancer la commande
 
 Pour utiliser VoIp vous pouvez utiliser X-Lite 
 <pre><a href="https://www.counterpath.com/x-lite-download/" target="_blank">Téléchargement X-Lite</a></pre>
+
+Pour configurer X-Lite voici deux images explicatives<br>
+<img src="https://github.com/sebiba/adminReseaux/blob/master/voip/xlite.PNG" alt="X-Lite">
+<img src="https://github.com/sebiba/adminReseaux/blob/master/voip/Conf.PNG" alt="conf">
