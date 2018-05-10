@@ -3,7 +3,7 @@
 <p>Les fichiers nécessaire à l'installation d'un container mail avec notre configuration sont disponible a cette adresse</p>
 <pre><a href="https://github.com/sebiba/adminReseaux/tree/master/mail">repository mail</a></pre>
 <p>le fichier en racine <i>.env</i> est le plus important car c'est dans ce fichier que vous pouvez modifier la configuration du serveur et activer ou désactiver certaine fonctions.</p><br>
-<p>affin de configurer les adresses mails, les principales commandes sont:</p>
+<p>affin de configurer les adresses mails, les principales commandes sont:</p><br>
 <ul>
     <li>ajouter un email</li>
 <pre>./setup.sh email add email password</pre>
