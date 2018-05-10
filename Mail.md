@@ -13,3 +13,4 @@
 <pre>./setup.sh email list</pre>
     <li>afficher les logs du serveur</li>
 <pre>./setup.sh debug show-mail-logs</pre>
+</ul>
