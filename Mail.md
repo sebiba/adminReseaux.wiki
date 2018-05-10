@@ -15,10 +15,10 @@
 <pre>./setup.sh debug show-mail-logs</pre>
 </ul>
 <h2>composition</h2>
-<a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/postfix-accounts.cf">postfix-accounts.cf</a><span>list des adresses mails avec une clé de cryptage sha512 associée</span><br>
-<a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/chksum">chksum</a><span>clé de cryptage sha512</span><br>
-<a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/opendkim/TrustedHosts">TrustedHosts</a><span>lists des adresses de confiance</span><br>
-<a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/opendkim/SigningTable">SigningTable</a><span>nom de domaine</span><br>
-<a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/opendkim/KeyTable">KeyTable</a><span>lien vers la clé privée rsa dans le fichier mail.private</span><br>
-<a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/opendkim/keys/wt9.ephec-ti.be/mail.private">mail.private</a><span>clé privée rsa pour securiser</span><br>
-<a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/opendkim/keys/wt9.ephec-ti.be/mail.txt">mail.txt</a><span>clé DKIM devant etre inscrite dans le dns</span>
+<a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/postfix-accounts.cf"> : postfix-accounts.cf</a><span> : liste des adresses mails avec une clé de cryptage sha512 associée</span><br>
+<a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/chksum">chksum</a><span> : clé de cryptage sha512</span><br>
+<a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/opendkim/TrustedHosts">TrustedHosts</a><span> : lists des adresses de confiance</span><br>
+<a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/opendkim/SigningTable">SigningTable</a><span> : nom de domaine</span><br>
+<a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/opendkim/KeyTable">KeyTable</a><span> : lien vers la clé privée rsa dans le fichier mail.private</span><br>
+<a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/opendkim/keys/wt9.ephec-ti.be/mail.private">mail.private</a><span> : clé privée rsa pour securiser</span><br>
+<a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/opendkim/keys/wt9.ephec-ti.be/mail.txt">mail.txt</a><span> : clé DKIM devant etre inscrite dans le dns</span>
