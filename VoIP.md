@@ -1,7 +1,5 @@
 Pour lancer la VoIp, télécharger les fichiers ci dessous
-
-- à venir
-
+<pre><a href="https://github.com/sebiba/adminReseaux/tree/master/bind">Configuration DNS</a></pre>
 Il faut absolument changer l'adresse IP dans le fichier sip.conf avec votre adresse IP du serveur.
 
 Ensuite si besoin vous pouvez faire des modifications dans les fichiers 
@@ -11,4 +9,4 @@ extension.conf : changer le dial-plan
 
 Pour ajouter des options ou focntionnalités, n'hésitez pas à aller voir sur ce site-là : 
 
-- à venir
+- <pre><a href="https://github.com/sebiba/adminReseaux/tree/master/bind">Configuration DNS</a></pre>
