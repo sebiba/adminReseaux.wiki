@@ -22,4 +22,5 @@
       <li>data/db/mysql/* (Fichiers relatifs à la base de données) </li>
     </ul>
   </li>
+<li>Pour le troubleshooting voir <a href="https://blog.serverdensity.com/troubleshoot-nginx/">ici</a>
 </ul>
