@@ -7,5 +7,4 @@ Il faut que la réponse renvoie "syntax is OK et "test is succesful". Dans le ca
 <li>Est-ce que Nginx tourne ?</li>
 <pre>systemctl status nginx.service</pre>
 Il faut que le service soit active.
-<li>Vérifier si le port est ouvert</li>
 
