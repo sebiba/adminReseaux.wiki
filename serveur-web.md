@@ -19,7 +19,7 @@
     <ul>
       <li>etc/nginx/*.conf (sert à configurer les trois sites) </li>
       <li>web/* (page html ou php pour programmer leprogrammer les sites) </li>
-      <li>data/db/mysql/* (Fichiers relatifs à la base de données) </li>
+      <li>data/db/mysql/* (Fichiers relatifs à la base de données qu'il faudra créer vide) </li>
     </ul>
   </li>
 <li>Pour le troubleshooting voir <a href="https://blog.serverdensity.com/troubleshoot-nginx/">ici</a>
