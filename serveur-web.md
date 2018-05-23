@@ -19,8 +19,14 @@
     <ul>
       <li>etc/nginx/*.conf (sert à configurer les trois sites) </li>
       <li>web/* (page html ou php pour programmer leprogrammer les sites) </li>
-      <li>data/db/mysql/* (Fichiers relatifs à la base de données qu'il faudra créer vide) </li>
+      <li>data/db/mysql/ (Fichiers relatifs à la base de données qu'il faudra créer vide) </li>
     </ul>
   </li>
-<li>Pour le troubleshooting voir <a href="https://blog.serverdensity.com/troubleshoot-nginx/">ici</a>
 </ul>
+<h3>Troubleshooting </h3>
+<ol> 
+<li>Faire un ping vers l'adresse IP => vérifier si le serveur est UP </li>
+<li>Faire un dig vers l'adresse du site => vérifier que le DNS est correct </li>
+<li>nmap adresse IP du serveur => vérifier que le port 80 est ouvert </li>
+<li>Dans le container nginx -t => vérifier la configuration</li>
+</ol>
