@@ -22,3 +22,6 @@
 <a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/opendkim/KeyTable">KeyTable</a><span> : lien vers la clé privée rsa dans le fichier mail.private</span><br>
 <a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/opendkim/keys/wt9.ephec-ti.be/mail.private">mail.private</a><span> : clé privée rsa pour securiser</span><br>
 <a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/opendkim/keys/wt9.ephec-ti.be/mail.txt">mail.txt</a><span> : clé DKIM devant etre inscrite dans le dns</span>
+
+<h2>portail internet</h2>
+<p>nous avons choisis d'intégrer a notre image <a href="https://roundcube.net/">roundCube</a>. affin d'accéder au portail,l'url est la suivant <i>webmail.wt9.ephec-ti.be</i> il est possible de modifier de multiples paramètres du portail à adresse <i>webmail.wt9.ephec-ti.be/installer</i> </p>
