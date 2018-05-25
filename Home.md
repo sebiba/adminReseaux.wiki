@@ -12,7 +12,7 @@
 <h3><u>Schéma logique:</u></h3>
 <img src="https://github.com/sebiba/adminReseaux/blob/master/Sch%C3%A9ma%20logique.png">
 <h3><u>Schéma physique:</u></h3>
-<img src="https://github.com/sebiba/adminReseaux/blob/master/Sch%C3%A9ma%20physique.png">
+<img src="https://github.com/sebiba/adminReseaux/blob/master/Sch%C3%A9maPhysique.png">
 
 
 <h2>Mission 1:</h2>
