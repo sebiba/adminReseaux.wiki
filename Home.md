@@ -6,6 +6,8 @@
 <li>Un site e-commerce (db) b2b.wt9.ephec-ti.be</li>
 <li>Un intranet             intranet.wt9.ephec-ti.be</li>
 <li>Un sevice mail avec des adresses employés et des adresses théorique (contact, b2b, ...)</li>
+<li>Un service de voix par IP (VOIP) pour communiquer en interne et en externe</li>
+<li>Un serveur de partage de fichier pour en stocker et en mettre en commun</li>
 <ul>
 
 <h2>Schémas</h2>
