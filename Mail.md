@@ -6,21 +6,23 @@
 <u>email</u>
 <ul>
     <li>ajouter un email</li>
-<pre>./setup.sh email add /email/ /password/</pre>
+<pre>./setup.sh email add /email\ /password\</pre>
     <li>retirer un email</li>
-<pre>./setup.sh email del /email/</pre>
+<pre>./setup.sh email del /email\</pre>
     <li>lister les emails du serveur</li>
 <pre>./setup.sh email list</pre>
 </ul>
 <u>alias</u>
 <ul>
     <li>ajouter un alias</li>
-<pre>./setup.sh alias add /alias/ /email/</pre>
+<pre>./setup.sh alias add /alias\ /email\</pre>
     <li>retirer un alias</li>
-<pre>./setup.sh alias del /alias/ /email/</pre>
+<pre>./setup.sh alias del /alias\ /email\</pre>
     <li>lister les alias du serveur</li>
 <pre>./setup.sh alias list</pre>
 </ul>
+<h3>le fichier .env</h3>
+<p>le fichier .env present dans le même dossier que le fichier setup.sh contient la configuration de tout les modules disponible.</p>
 <h2>Composition</h2>
 <a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/postfix-accounts.cf">postfix-accounts.cf</a><span> : liste des adresses mails avec une clé de cryptage sha512 associée</span><br>
 <a href="https://github.com/sebiba/adminReseaux/blob/master/mail/config/chksum">chksum</a><span> : clé de cryptage sha512</span><br>
