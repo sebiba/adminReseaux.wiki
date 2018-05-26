@@ -10,7 +10,7 @@ Ensuite si besoin vous pouvez faire des modifications dans les fichiers :
 <li>iax.conf : permet de faire un lien direct vers un autre serveur Asterisk
 </ul>
 <br>
-Pour ajouter des options ou focntionnalités, n'hésitez pas à aller voir sur ce site-là : 
+Pour ajouter des options ou fonctionnalités, n'hésitez pas à aller voir sur ce site-là : 
 
 <pre><a href="https://www.networklab.fr/configuration-basique-dasterisk/" target="_blank">Configurations supplémentaires</a></pre>
 Ensuite lancer la commande
