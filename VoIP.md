@@ -7,6 +7,7 @@ Ensuite si besoin vous pouvez faire des modifications dans les fichiers :
 <li>users.conf : changer les utilisateurs de la VoIp</li>
 <li>Voicemail.conf : changer la boite vocale des utilisateurs</li>
 <li>extension.conf : changer le dial-plan</li>
+<li>iax.conf : permet de faire un lien direct vers un autre serveur Asterisk
 </ul>
 <br>
 Pour ajouter des options ou focntionnalités, n'hésitez pas à aller voir sur ce site-là : 
