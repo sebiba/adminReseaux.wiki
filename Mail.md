@@ -6,18 +6,18 @@
 <u>email</u>
 <ul>
     <li>ajouter un email</li>
-<pre>./setup.sh email add email password</pre>
+<pre>./setup.sh email add /email/ /password/</pre>
     <li>retirer un email</li>
-<pre>./setup.sh email del email</pre>
+<pre>./setup.sh email del /email/</pre>
     <li>lister les emails du serveur</li>
 <pre>./setup.sh email list</pre>
 </ul>
 <u>alias</u>
 <ul>
     <li>ajouter un alias</li>
-<code>./setup.sh alias add <alias> <email></code>
+<pre>./setup.sh alias add /alias/ /email/</pre>
     <li>retirer un alias</li>
-<pre>./setup.sh alias del alias email</pre>
+<pre>./setup.sh alias del /alias/ /email/</pre>
     <li>lister les alias du serveur</li>
 <pre>./setup.sh alias list</pre>
 </ul>
