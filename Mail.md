@@ -15,7 +15,7 @@
 <u>alias</u>
 <ul>
     <li>ajouter un alias</li>
-<pre>./setup.sh alias add <alias> <email></pre>
+<code>./setup.sh alias add <alias> <email></code>
     <li>retirer un alias</li>
 <pre>./setup.sh alias del alias email</pre>
     <li>lister les alias du serveur</li>
