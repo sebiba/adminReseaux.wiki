@@ -16,3 +16,12 @@
 <li>Une fois cela terminé, nous avons pu tester nos adresses et on a remarqué que l'intranet ne fonctionnait toujours pas...</li>
 <li>Nous avons ensuite ajouter les Resource Record nécesaire au fonctionnement du mail</li>
 </ol>
+
+<h2>TroobleShooting</h2>
+<ul>
+<li>Regarder les logs grâce à la commande <pre><code>sudo docker logs bind</code></pre></li>
+<li>Faire la commande <pre><code>dig wt9.ephec-ti.be</code></pre></li>
+<li>Faire la commande dig pour les autres noms de domaine</li>
+<li>Faire la commande <pre><code>curl www.wt9.ephec-ti.be</code></pre></li>
+<li>Faire la même chose pour chaque site web</li>
+</ul>
