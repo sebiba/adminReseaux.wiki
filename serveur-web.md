@@ -4,7 +4,7 @@
   <li>Étapes d’installation
     <ul>
       <li> Télécharger le docker-compose au lien ci-dessus</li>
-      <li> Créer un dossier data puis a l'intérieur db puis mysql ou si vous avez déjà ce fichier mettez le avec les autres dossier</li>
+      <li> Créer un dossier data puis à l'intérieur db puis mysql ou si vous avez déjà ce fichier mettez le avec les autres dossier</li>
       <li>Lancer le container : <pre><code>sudo docker-compose up -d</code></pre></li>
       <li>Vos sites web tournent. Vérifier aux adresses
         <ol><br>
