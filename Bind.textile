@@ -10,7 +10,7 @@
 <h2>Difficultés rencontrées et étapes de réalisation</h2>
 <ol>
 <li>Au début, nous avons des difficultés à se rappeler des mécanismes du DNS, du fonctionnement des fichiers de configurations de celui-ci.</li>
-<li>Nous avons tut d'abord travailler à l'intérieur d'un container pour comprendre comment cela fonctionnait, trouver tout ce qu'il fallait mettre dans les fichiers de configuration.</li>
+<li>Nous avons tout d'abord travailler à l'intérieur d'un container pour comprendre comment cela fonctionnait, trouver tout ce qu'il fallait mettre dans les fichiers de configuration.</li>
 <li>Nous avons ensuite commencer à créer un Dockerfile et tous les fichiers de configuration utiles à notre DNS.</li>
 <li>Nous avons ensuite effectué des premiers tests peu concluant... Il y avait une erreur dans nos fichiers de zone, il manquait des points à la fin des SOA...
 <li>Une fois cela terminé, nous avons pu tester nos adresses et on a remarqué que l'intranet ne fonctionnait toujours pas...</li>
