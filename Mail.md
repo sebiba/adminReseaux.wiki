@@ -35,6 +35,9 @@
 <h2>portail internet</h2>
 <p>Nous avons choisis d'intégrer à notre image <a href="https://roundcube.net/">roundCube</a>. Afin d'accéder au portail, l'url est la suivante <i>webmail.wt9.ephec-ti.be</i> il est possible de modifier de multiples paramètres du portail à adresse <i>webmail.wt9.ephec-ti.be/installer</i>. roundcube a besoin de apache avec extensions php et d'une base de données mysql, fournis dans l'image.</p>
 
+<h2>Validation</h2>
+<p>Afin de vérifier le bon fonctionement du service mail, nous avons envoyé et reçu plusieurs mails d'une adresse du serveur vers une adresse local. Ensuite nous avons testé vers des adresses externes tels que gmail. Nous avons aussi pu tester nous même le portail internet qui fonctionne parfaitement. En observant le fichier de log nous n’avons vu aucune erreur particulière.</p>
+
 <h2>troubleshoot</h2>
 <p>Plusieurs outils sont à la disposition pour diagnostiquer un problème dans le container mail. Dans le dossier contenant le fichier setup.sh, cette commande permet d'afficher les logs du serveur.</p>
 <pre>./setup.sh debug show-mail-logs</pre>
