@@ -14,7 +14,7 @@
 <li>Nous avons ensuite commencer à créer un Dockerfile et tous les fichiers de configuration utiles à notre DNS.</li>
 <li>Nous avons ensuite effectué des premiers tests peu concluant... Il y avait une erreur dans nos fichiers de zone, il manquait des points à la fin des SOA...
 <li>Une fois cela terminé, nous avons pu tester nos adresses et on a remarqué que l'intranet ne fonctionnait toujours pas...</li>
-<li>Nous avons ensuite ajouter les Resource Record nécesaire au fonctionnement du mail</li>
+<li>Nous avons ensuite ajouter les Ressources Records nécessaires au fonctionnement du mail</li>
 </ol>
 
 <h2>TroobleShooting</h2>
