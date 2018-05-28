@@ -17,6 +17,9 @@
 <li>Nous avons ensuite ajouter les Ressources Records nécessaires au fonctionnement du mail</li>
 </ol>
 
+<h2>Validation</h2>
+<p>Pour le DNS la commande dig renvoyait pour les trois sites une réponse de NOERROR montrant que cela fonctionne bien. Nous avons testé pour les autres domaines (mail.wt9.ephec-ti.be et _sip._tcp.wt9.ephec-ti.be) et nous avons également reçu une réponse positive.</p>
+
 <h2>TroobleShooting</h2>
 <ul>
 <li>Regarder les logs grâce à la commande <pre><code>sudo docker logs bind</code></pre></li>
