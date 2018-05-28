@@ -23,7 +23,11 @@
     </ul>
   </li>
 </ul>
-<h3>Troubleshooting </h3>
+
+<h2>Validation</h2>
+<p>Pour les sites nous avons vérifié que nous arrivions bien à les atteindre aux adresses respectives. Le site vitrine ne devait afficher que du texte mais pour b2b nous avons vérifié que lors d’un insert la base de données ajoutait bien l’utilisateur demandé. Pour l’intranet, nous avons testé un utilisateur étant dans la base de données et permettant d’entrer dans l’intranet alors qu’une autre personne sera refusée. Il est important que pour les sites web le port 80 soit ouvert sinon cela ne marchera pas. </p>
+
+<h2>Troubleshooting </h2>
 <ol> 
 <li>Faire un ping vers l'adresse IP => vérifier si le serveur est UP </li>
 <li>Faire un dig vers l'adresse du site => vérifier que le DNS est correct </li>
