@@ -33,5 +33,5 @@ Pour configurer X-Lite voici deux images explicatives<br>
 <li>Commande sip show peers => Permet de voir si les utilisateurs sont bien présents et connectés</li>
 <li>Commande iax2 show peers => Permet de voir la connexion iax vers un autre serveur Asterisk</li>
 <li>Voir le fichier de log</li>
-<li>Voir les ports ouverts</li>
+<li>Voir si le port 5060 est ouvert</li>
 </ol>
