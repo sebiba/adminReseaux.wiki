@@ -28,10 +28,10 @@ Pour configurer X-Lite voici deux images explicatives<br>
 <p>Pour la VoIP, la grande partie s’est fait avec des tests d’appel d’une personne vers une autre. Nous sommes aller dans la console Asterisk (asterisk –rvvvv) pour voir les appels passés. Grâce à certaines commandes nous avons vérifié quelques configurations (iax2 show peers, sip show peers). C’est également la que nous voyons quand quelqu’un essaye d’utiliser mon serveur Asterisk. </p>
 
 <h2>Troubleshooting</h2>
-<ul>
+<ol>
 <li>Commande asterisk -rvvvv => Permet de voir l'activité sur le serveur Asterisk</li> 
 <li>Commande sip show peers => Permet de voir si les utilisateurs sont bien présents et connectés</li>
 <li>Commande iax2 show peers => Permet de voir la connexion iax vers un autre serveur Asterisk</li>
 <li>Voir le fichier de log</li>
 <li>Voir les ports ouverts</li>
-</ul>
+</ol>
